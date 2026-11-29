@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { CopyEmail, HomepageShortcuts } from '@/components/home/HomepageActions';
 import { homepageData } from '@/data/homepage';
+import { profile } from '@/data/portfolio';
 
 const { meta, hero, selectedWork, technologies, valueAreas, howIWork, credentials, writing, contact } =
   homepageData;
@@ -17,19 +19,33 @@ export default function Home() {
   return (
     <div data-portfolio-home className="folio mx-auto max-w-5xl px-5 sm:px-8">
       <section className="py-14 sm:py-24" aria-labelledby="home-name">
-        <h1 id="home-name" className="text-4xl font-semibold tracking-tight sm:text-6xl">{hero.name}</h1>
-        <p className="mt-3 text-xl font-semibold tracking-tight sm:text-2xl">{hero.role}</p>
-        <p className="folio-muted mt-5 max-w-2xl leading-relaxed">{hero.summary}</p>
-        <div className="folio-muted mt-5 flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs">
-          <span>{hero.status}</span>
-          <span>{hero.location}</span>
-        </div>
-        <div className="mt-6 flex flex-wrap items-center gap-3 text-sm">
-          {hero.links.map(({ label, href }, index) => (
-            <a key={href} href={href} className={index === 0 ? 'folio-primary' : 'folio-link px-2 py-2'}>
-              {label}
-            </a>
-          ))}
+        <div className="grid items-center gap-7 md:grid-cols-[minmax(0,1fr)_minmax(0,15rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,19rem)] lg:gap-10">
+          <div>
+            <h1 id="home-name" className="text-4xl font-semibold tracking-tight sm:text-6xl">{hero.name}</h1>
+            <p className="mt-3 text-xl font-semibold tracking-tight sm:text-2xl">{hero.role}</p>
+            <p className="folio-muted mt-5 max-w-2xl leading-relaxed">{hero.summary}</p>
+            <div className="folio-muted mt-5 flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs">
+              <span>{hero.status}</span>
+              <span>{hero.location}</span>
+            </div>
+            <div className="mt-6 flex flex-wrap items-center gap-3 text-sm">
+              {hero.links.map(({ label, href }, index) => (
+                <a key={href} href={href} className={index === 0 ? 'folio-primary' : 'folio-link px-2 py-2'}>
+                  {label}
+                </a>
+              ))}
+            </div>
+          </div>
+          <div className="folio-rule relative aspect-[4/3] w-full max-w-xs overflow-hidden rounded-xl border md:justify-self-end">
+            <Image
+              src={profile.profileImage}
+              alt={hero.name}
+              fill
+              priority
+              sizes="(min-width: 1024px) 304px, (min-width: 768px) 240px, (min-width: 365px) 320px, calc(100vw - 40px)"
+              className="object-cover object-center"
+            />
+          </div>
         </div>
         <dl className="folio-rule mt-9 grid grid-cols-2 border-y sm:grid-cols-4">
           {hero.metrics.map(({ value, label }) => (
