@@ -3,7 +3,7 @@ export const profile = {
   nameShort: 'Zin',
   title: 'Senior Full Stack Engineer',
   tagline:
-    'At CoverGo, my team and I build and run a life insurance distribution platform. I develop policy workflows across the frontend and backend and help ship them to production.',
+    'I build and ship frontend and backend features for a life insurance distribution platform.',
   location: 'Ho Chi Minh City, Vietnam',
   timezone: 'GMT+7',
   email: 'kyawzinucsm89@gmail.com',

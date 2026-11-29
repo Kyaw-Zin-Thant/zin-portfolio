@@ -29,6 +29,10 @@ export default function HowIWork() {
           </motion.div>
         ))}
       </div>
+      <dl className="mt-5 flex flex-wrap gap-x-3 text-sm">
+        <dt className="font-semibold">Tools</dt>
+        <dd style={{ color: 'var(--muted)' }}>Claude Code · Jira · Slack · GitHub Actions · Kubernetes</dd>
+      </dl>
     </section>
   );
 }

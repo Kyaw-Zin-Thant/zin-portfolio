@@ -32,35 +32,11 @@ export default function HeroSection() {
           <h1 className="font-display mt-2 text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
             <span className="text-gradient">{profile.name}</span>
           </h1>
-          <p className="font-display mt-4 text-xl font-semibold sm:text-2xl">{profile.title} at CoverGo</p>
+          <p className="font-display mt-4 text-2xl font-semibold sm:text-3xl">{profile.title} at CoverGo</p>
 
           <p className="mt-5 max-w-xl text-lg leading-relaxed" style={{ color: 'var(--muted)' }}>
             {profile.tagline}
           </p>
-
-          <div className="card-glass mt-5 max-w-xl border-l-2 border-l-cyan-500 p-4">
-            <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-              <strong className="font-display text-2xl font-bold text-gradient">21% → 91%</strong>
-              <span className="text-sm font-semibold">Document field resolution</span>
-            </p>
-            <p className="mt-1 text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>
-              I traced missing form fields to the mapping layer and rebuilt how extracted data reaches the form.
-            </p>
-            <Link href="/projects/document-extraction" className="mt-2 inline-flex items-center gap-2 text-sm font-semibold underline underline-offset-4">
-              Read the case study <FiArrowRight aria-hidden="true" />
-            </Link>
-          </div>
-
-          <dl className="mt-5 space-y-2 text-sm" style={{ color: 'var(--muted)' }}>
-            <div className="flex flex-wrap items-baseline gap-x-3">
-              <dt className="font-semibold" style={{ color: 'var(--foreground)' }}>Stack</dt>
-              <dd>Vue 3 · NestJS · Temporal</dd>
-            </div>
-            <div className="flex flex-wrap items-baseline gap-x-3">
-              <dt className="font-semibold" style={{ color: 'var(--foreground)' }}>Tools</dt>
-              <dd>Claude Code · Jira · Slack · GitHub Actions · Kubernetes</dd>
-            </div>
-          </dl>
 
           <div className="mt-6 flex flex-wrap gap-3">
             <Link href="#selected-work" className="btn-primary">
