@@ -3,7 +3,7 @@ export const profile = {
   nameShort: 'Zin',
   title: 'Senior Full Stack Engineer',
   tagline:
-    'I work with my team to design, build, and maintain a life-insurance distribution platform. My work spans frontend applications, backend services, and production releases.',
+    'At CoverGo, I work with my team to build and run a life insurance distribution platform, from the frontend to backend services and production releases. I use Claude Code daily to explore the codebase, debug issues, and write tests.',
   location: 'Ho Chi Minh City, Vietnam',
   timezone: 'GMT+7',
   email: 'kyawzinucsm89@gmail.com',
