@@ -3,7 +3,7 @@ export const profile = {
   nameShort: 'Zin',
   title: 'Senior Full Stack Engineer',
   tagline:
-    'I build and run a life insurance distribution platform end to end — Vue 3 frontend, NestJS and Temporal services, and the releases that ship them to production. I work best on problems nobody has measured yet: I took our document-extraction pipeline from 21% to 91% field resolution by proving the issue was mapping, not AI accuracy.',
+    'At CoverGo, my team and I build and run a life insurance distribution platform. I develop policy workflows across the frontend and backend and help ship them to production.',
   location: 'Ho Chi Minh City, Vietnam',
   timezone: 'GMT+7',
   email: 'kyawzinucsm89@gmail.com',

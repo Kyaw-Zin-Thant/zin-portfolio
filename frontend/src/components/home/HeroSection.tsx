@@ -38,6 +38,19 @@ export default function HeroSection() {
             {profile.tagline}
           </p>
 
+          <div className="card-glass mt-5 max-w-xl border-l-2 border-l-cyan-500 p-4">
+            <p className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+              <strong className="font-display text-2xl font-bold text-gradient">21% → 91%</strong>
+              <span className="text-sm font-semibold">Document field resolution</span>
+            </p>
+            <p className="mt-1 text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>
+              I traced missing form fields to the mapping layer and rebuilt how extracted data reaches the form.
+            </p>
+            <Link href="/projects/document-extraction" className="mt-2 inline-flex items-center gap-2 text-sm font-semibold underline underline-offset-4">
+              Read the case study <FiArrowRight aria-hidden="true" />
+            </Link>
+          </div>
+
           <dl className="mt-5 space-y-2 text-sm" style={{ color: 'var(--muted)' }}>
             <div className="flex flex-wrap items-baseline gap-x-3">
               <dt className="font-semibold" style={{ color: 'var(--foreground)' }}>Stack</dt>
@@ -49,7 +62,7 @@ export default function HeroSection() {
             </div>
           </dl>
 
-          <div className="mt-10 flex flex-wrap gap-3">
+          <div className="mt-6 flex flex-wrap gap-3">
             <Link href="#selected-work" className="btn-primary">
               See my work <FiArrowRight />
             </Link>
