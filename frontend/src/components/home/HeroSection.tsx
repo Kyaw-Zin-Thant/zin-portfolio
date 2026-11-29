@@ -38,6 +38,17 @@ export default function HeroSection() {
             {profile.tagline}
           </p>
 
+          <dl className="mt-5 space-y-2 text-sm" style={{ color: 'var(--muted)' }}>
+            <div className="flex flex-wrap items-baseline gap-x-3">
+              <dt className="font-semibold" style={{ color: 'var(--foreground)' }}>Stack</dt>
+              <dd>Vue 3 · NestJS · Temporal</dd>
+            </div>
+            <div className="flex flex-wrap items-baseline gap-x-3">
+              <dt className="font-semibold" style={{ color: 'var(--foreground)' }}>Tools</dt>
+              <dd>Claude Code · Jira · Slack · GitHub Actions · Kubernetes</dd>
+            </div>
+          </dl>
+
           <div className="mt-10 flex flex-wrap gap-3">
             <Link href="#selected-work" className="btn-primary">
               See my work <FiArrowRight />
