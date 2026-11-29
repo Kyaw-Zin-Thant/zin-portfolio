@@ -107,6 +107,7 @@ export const projects: Project[] = [
     description:
       'Dealer operations platform supporting auction and inventory workflows for Manheim / Cox Automotive.',
     impacts: [
+      'Led the Datadog → New Relic migration for Workbench, managing alerts with Terraform and routing incidents to PagerDuty',
       'Full-stack features: Sale Setup Tool+, lanes, inventory assignment',
       'Microservices on AWS (EC2, Lambda, SQS, RDS) with improved alerting',
       'Led auth migration SAML → Okta and CI/CD Jenkins → GitHub Actions',
@@ -250,7 +251,7 @@ export const experience = [
     website: 'https://www.fpt-software.com/',
     logo: '/fpt.png',
     summary:
-      'Workbench platform for Cox Automotive / Manheim dealer operations. Microservices, observability, and auth migration (SAML → Okta).',
+      'Workbench platform for Cox Automotive / Manheim dealer operations. Led the Datadog → New Relic migration and worked on AWS microservices and the SAML → Okta authentication migration.',
     technologies: ['Java', 'Spring Boot', 'React', 'MySQL', 'AWS', 'Terraform', 'New Relic'],
   },
   {
