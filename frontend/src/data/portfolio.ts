@@ -3,7 +3,7 @@ export const profile = {
   nameShort: 'Zin',
   title: 'Senior Full Stack Engineer',
   tagline:
-    'I build life-insurance distribution software at CoverGo, from end-to-end policy issuance to AI document extraction and production releases.',
+    'I work with my team to design, build, and maintain a life-insurance distribution platform. My work spans frontend applications, backend services, and production releases.',
   location: 'Ho Chi Minh City, Vietnam',
   timezone: 'GMT+7',
   email: 'kyawzinucsm89@gmail.com',
@@ -88,7 +88,7 @@ export const projects: Project[] = [
     domain: 'Insurtech · CoverGo',
     role: 'Senior Full Stack Engineer',
     description:
-      'I initialized and now co-lead the monorepo for a life-insurance distribution platform, spanning a Vue 3 SPA, a NestJS and Temporal worker, and a shared type library.',
+      'I work with the CoverGo team on a life-insurance distribution platform. I helped establish the monorepo, which includes a Vue 3 SPA, a NestJS and Temporal worker, and a shared type library.',
     impacts: [
       'Built Policy Issuance end to end, including contract validation, premium schedules, shipment tracking, generated letters, and reminders',
       'Built document classification and splitting, a job ledger for distributed workers, and a shared OCR-to-form field mapper',
@@ -241,7 +241,7 @@ export const experience = [
     website: 'https://covergo.com/',
     logo: '/covergo.png',
     summary:
-      'Initialized and now co-lead the platform codebase. Built Policy Issuance end to end and delivered AI document extraction, case workflows, and releases to UAT and production.',
+      'Develop and maintain a life-insurance distribution platform with the CoverGo engineering team. My contributions include end-to-end Policy Issuance, AI document extraction, and releases to UAT and production.',
     technologies: ['Vue 3', 'TypeScript', 'NestJS', 'Temporal', 'Nx', 'GitHub Actions'],
   },
   {
