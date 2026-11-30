@@ -18,6 +18,10 @@ export default function CaseStudy() {
             <p className="mt-2 leading-relaxed" style={{ color: 'var(--muted)' }}>I built a repeatable comparison for the old and new mappers, then updated the mapping rules for the new schema vocabulary.</p>
           </section>
           <section>
+            <h2 className="font-display text-2xl font-semibold">The result</h2>
+            <p className="mt-2 leading-relaxed" style={{ color: 'var(--muted)' }}>Key resolution rose from 21% to 91% when I compared the two mappers against the same schemas.</p>
+          </section>
+          <section>
             <h2 className="font-display text-2xl font-semibold">How I verified it</h2>
             <p className="mt-2 leading-relaxed" style={{ color: 'var(--muted)' }}>I used scrambled keys as a negative control to confirm the test could detect a mapping failure. I tracked key resolution separately from extraction repeatability, since these measure different parts of the workflow.</p>
           </section>

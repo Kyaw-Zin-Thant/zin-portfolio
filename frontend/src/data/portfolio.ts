@@ -3,7 +3,7 @@ export const profile = {
   nameShort: 'Zin',
   title: 'Senior Full Stack Engineer',
   tagline:
-    'I work with my team to design, build, and maintain a life-insurance distribution platform. My work spans frontend applications, backend services, and production releases.',
+    'I build and ship frontend and backend features for a life insurance distribution platform.',
   location: 'Ho Chi Minh City, Vietnam',
   timezone: 'GMT+7',
   email: 'kyawzinucsm89@gmail.com',

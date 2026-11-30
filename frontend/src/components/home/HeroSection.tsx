@@ -32,13 +32,13 @@ export default function HeroSection() {
           <h1 className="font-display mt-2 text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
             <span className="text-gradient">{profile.name}</span>
           </h1>
-          <p className="font-display mt-4 text-xl font-semibold sm:text-2xl">{profile.title} at CoverGo</p>
+          <p className="font-display mt-4 text-2xl font-semibold sm:text-3xl">{profile.title} at CoverGo</p>
 
           <p className="mt-5 max-w-xl text-lg leading-relaxed" style={{ color: 'var(--muted)' }}>
             {profile.tagline}
           </p>
 
-          <div className="mt-10 flex flex-wrap gap-3">
+          <div className="mt-6 flex flex-wrap gap-3">
             <Link href="#selected-work" className="btn-primary">
               See my work <FiArrowRight />
             </Link>
