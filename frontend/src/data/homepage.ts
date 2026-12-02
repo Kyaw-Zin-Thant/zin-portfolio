@@ -2,7 +2,7 @@ export const homepageData = {
   "meta": {
     "title": "Kyaw Zin Thant — Senior Full Stack Engineer",
     "description": "Senior Full Stack Engineer architecting distributed insurance workflows, AI document pipelines, and fault-tolerant web platforms.",
-    "url": "https://kyaw-zin-thant-orpin.vercel.app"
+    "url": "https://kyawzinthant.dev"
   },
   "hero": {
     "name": "Kyaw Zin Thant",
@@ -248,11 +248,11 @@ export const homepageData = {
   "contact": {
     "heading": "Building something ambitious?",
     "summary": "I’m open to senior full stack roles, architecture consulting, and technical collaborations. Remote-friendly from Ho Chi Minh City, Vietnam.",
-    "email": "kyawzinucsm89@gmail.com",
+    "email": "contact@kyawzinthant.dev",
     "links": [
       {
         "label": "Email",
-        "href": "mailto:kyawzinucsm89@gmail.com"
+        "href": "mailto:contact@kyawzinthant.dev"
       },
       {
         "label": "Download resume",

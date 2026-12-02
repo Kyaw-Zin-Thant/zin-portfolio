@@ -6,7 +6,7 @@ export const profile = {
     'I build and ship frontend and backend features for a life insurance distribution platform.',
   location: 'Ho Chi Minh City, Vietnam',
   timezone: 'GMT+7',
-  email: 'kyawzinucsm89@gmail.com',
+  email: 'contact@kyawzinthant.dev',
   phone: '+84 077 923 2312',
   resumePath: '/Kyaw_Zin_Thant_2026.pdf',
   profileImage: '/profile.jpg',
