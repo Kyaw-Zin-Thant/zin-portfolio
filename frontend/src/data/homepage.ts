@@ -1,3 +1,5 @@
+import { education, fptPeriod, profile } from './portfolio';
+
 export const homepageData = {
   "meta": {
     "title": "Kyaw Zin Thant — Senior Full Stack Engineer",
@@ -5,11 +7,11 @@ export const homepageData = {
     "url": "https://kyawzinthant.dev"
   },
   "hero": {
-    "name": "Kyaw Zin Thant",
-    "role": "Senior Full Stack Engineer at CoverGo",
-    "summary": "I architect and ship distributed insurance workflows, AI document pipelines, and fault-tolerant web platforms—from Vue 3 frontends to NestJS and Temporal workers. I use Claude daily as an engineering assistant to explore codebases, trace root causes, and ship test-verified changes.",
-    "location": "Ho Chi Minh City, Vietnam",
-    "status": "Open to senior roles & technical collaborations · GMT+7",
+    "name": profile.name,
+    "role": `${profile.title} at CoverGo`,
+    "summary": profile.tagline,
+    "location": profile.location,
+    "status": `Open to senior roles & technical collaborations · ${profile.timezone}`,
     "links": [
       {
         "label": "See my work",
@@ -25,16 +27,16 @@ export const homepageData = {
       },
       {
         "label": "GitHub",
-        "href": "https://github.com/Kyaw-Zin-Thant"
+        "href": profile.github
       },
       {
         "label": "LinkedIn",
-        "href": "https://www.linkedin.com/in/kyawzin-thant-16897615a/"
+        "href": profile.linkedin
       }
     ],
     "metrics": [
       {
-        "value": "7+ years",
+        "value": `${profile.yearsExperience} years`,
         "label": "Shipping production systems"
       },
       {
@@ -54,10 +56,11 @@ export const homepageData = {
   "selectedWork": [
     {
       "id": "covergo",
-      "title": "Life-insurance distribution platform · CoverGo",
+      "domain": "Insurtech",
+      "title": "Apeiron Distribution Platform · CoverGo",
       "role": "Senior Full Stack Engineer",
       "period": "Dec 2025 – Present",
-      "location": "Ho Chi Minh City, Vietnam",
+      "location": profile.location,
       "summary": "I work with the CoverGo team on an enterprise life-insurance distribution platform. I helped establish the monorepo, spanning a Vue 3 SPA, NestJS APIs, Temporal workers, and a shared TypeScript contract library.",
       "bullets": [
         "Built Policy Issuance end to end, including contract validation, premium schedules, shipment tracking, generated letters, and automated reminders.",
@@ -92,10 +95,11 @@ export const homepageData = {
     },
     {
       "id": "manheim",
+      "domain": "Automotive",
       "title": "Workbench — Manheim · Cox Automotive",
       "subtitle": "via FPT Software",
       "role": "Senior Full Stack Developer",
-      "period": "Apr 2023 – Jun 2025",
+      "period": fptPeriod,
       "location": "Vietnam",
       "summary": "Dealer operations platform supporting high-volume auction, lane management, and inventory workflows for Manheim / Cox Automotive.",
       "bullets": [
@@ -128,6 +132,7 @@ export const homepageData = {
     },
     {
       "id": "amdon",
+      "domain": "EdTech",
       "title": "Multi-tenant EdTech platforms · Amdon Consulting",
       "role": "Senior Backend Developer",
       "period": "Oct 2018 – Nov 2021",
@@ -224,8 +229,8 @@ export const homepageData = {
   },
   "credentials": {
     "education": {
-      "degree": "B.C.Sc. in Software Engineering & Computer Science",
-      "institution": "Computer University of Myeik, Myanmar"
+      "degree": education.degree,
+      "institution": `${education.school}, ${education.country}`
     },
     "certifications": [
       "AWS Data Engineering Nanodegree (Udacity)",
@@ -248,11 +253,11 @@ export const homepageData = {
   "contact": {
     "heading": "Building something ambitious?",
     "summary": "I’m open to senior full stack roles, architecture consulting, and technical collaborations. Remote-friendly from Ho Chi Minh City, Vietnam.",
-    "email": "contact@kyawzinthant.dev",
+    "email": profile.email,
     "links": [
       {
         "label": "Email",
-        "href": "mailto:contact@kyawzinthant.dev"
+        "href": `mailto:${profile.email}`
       },
       {
         "label": "Download resume",
@@ -260,11 +265,11 @@ export const homepageData = {
       },
       {
         "label": "GitHub",
-        "href": "https://github.com/Kyaw-Zin-Thant"
+        "href": profile.github
       },
       {
         "label": "LinkedIn",
-        "href": "https://www.linkedin.com/in/kyawzin-thant-16897615a/"
+        "href": profile.linkedin
       },
       {
         "label": "Medium",

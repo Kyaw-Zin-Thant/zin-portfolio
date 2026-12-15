@@ -55,7 +55,7 @@ export function HomepageShortcuts() {
   );
 }
 
-export function CopyEmail({ email }: { email: string }) {
+export function CopyEmail({ email, className = 'folio-primary' }: { email: string; className?: string }) {
   const [status, setStatus] = useState<'idle' | 'copied' | 'error'>('idle');
   const reset = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
@@ -74,7 +74,7 @@ export function CopyEmail({ email }: { email: string }) {
 
   return (
     <>
-      <button type="button" className="folio-primary" onClick={copy}>
+      <button type="button" className={className} onClick={copy}>
         {status === 'copied' ? 'Copied' : 'Copy email'}
       </button>
       <span role="status" className={status === 'error' ? 'w-full text-sm' : 'sr-only'}>

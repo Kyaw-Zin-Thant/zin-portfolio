@@ -3,7 +3,7 @@ export const profile = {
   nameShort: 'Zin',
   title: 'Senior Full Stack Engineer',
   tagline:
-    'I build and ship frontend and backend features for a life insurance distribution platform.',
+    'I build insurance workflows and document processing services at CoverGo, from Vue 3 interfaces to NestJS APIs and Temporal workers.',
   location: 'Ho Chi Minh City, Vietnam',
   timezone: 'GMT+7',
   email: 'contact@kyawzinthant.dev',
@@ -14,12 +14,12 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/kyaw-zin-thant-16897615a/',
   whatsapp: 'https://wa.me/66959494506',
   zalo: 'tel:+840559401740',
-  yearsExperience: '6+',
+  yearsExperience: '7+',
   mailtoSubject: 'Senior Full Stack Engineer — Opportunity',
 };
 
 export const highlights = [
-  { label: 'Years shipping', value: '6+', detail: 'Production systems' },
+  { label: 'Years shipping', value: profile.yearsExperience, detail: 'Production systems' },
   { label: 'Workflow orchestration', value: 'Temporal', detail: 'Insurance distribution' },
   { label: 'Domains', value: '4', detail: 'Insurtech · Auto · EdTech · Telco' },
   { label: 'Cloud focus', value: 'AWS', detail: 'Terraform · CI/CD' },
@@ -233,6 +233,8 @@ export const skillCategories = [
   },
 ];
 
+export const fptPeriod = 'Apr 2023 – May 2025';
+
 export const experience = [
   {
     period: 'Dec 2025 – Present',
@@ -245,7 +247,7 @@ export const experience = [
     technologies: ['Vue 3', 'TypeScript', 'NestJS', 'Temporal', 'Nx', 'GitHub Actions'],
   },
   {
-    period: 'Apr 2023 – May 2025',
+    period: fptPeriod,
     role: 'Senior Full Stack Developer',
     company: 'FPT Software',
     website: 'https://www.fpt-software.com/',
