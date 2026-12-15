@@ -11,8 +11,8 @@ export default function About() {
     <div className="section-pad mx-auto max-w-4xl">
       <SectionHeading
         label="About"
-        title="The engineer behind the commits"
-        subtitle={`${profile.title} from Myanmar, now in Vietnam — building enterprise systems with cloud-native discipline.`}
+        title="About me"
+        subtitle={`${profile.title} at CoverGo · ${profile.location}`}
       />
 
       <motion.div
@@ -21,15 +21,16 @@ export default function About() {
         animate={{ opacity: 1, y: 0 }}
       >
         <p style={{ color: 'var(--muted)' }}>
-          I have {profile.yearsExperience} years shipping for global teams — insurtech, automotive, EdTech,
-          and telco. Today at <strong className="text-cyan-500">CoverGo</strong>, I own full stack modules on
-          the Apeiron Access Portal with AI automation and secure identity. Before that at{' '}
-          <strong>FPT Software</strong>, I delivered Workbench for Manheim and led platform migrations (Okta,
-          New Relic, GitHub Actions, Terraform).
+          I have {profile.yearsExperience} years of experience across insurance, automotive, education,
+          and telecom. At CoverGo, I helped build the Apeiron Distribution Platform with the engineering
+          team, from setting up the monorepo to delivering frontend features, backend workflows, and
+          production releases. My work includes insurance applications, policy issuance, AI document
+          extraction, and audit history.
         </p>
         <p style={{ color: 'var(--muted)' }}>
-          Fluent in English. Comfortable in squads of 5 or 140. Hands-on with Vue, React, Node.js, Java/Spring
-          Boot, and AWS every week.
+          At FPT Software, I built dealer operations features for Cox Automotive’s Workbench and led
+          its Datadog to New Relic migration. Earlier, I built classroom and publishing services at
+          Amdon and exam practice software at Alchemist Academy.
         </p>
       </motion.div>
 
@@ -37,7 +38,6 @@ export default function About() {
         <SectionHeading
           label="Career"
           title="Experience"
-          subtitle="Aligned with my 2026 CV."
           align="left"
         />
 

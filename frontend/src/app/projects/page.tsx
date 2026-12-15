@@ -2,10 +2,19 @@
 
 import ProjectCard from '@/components/ProjectCard';
 import SectionHeading from '@/components/SectionHeading';
-import { projects } from '@/data/portfolio';
+import { homepageData } from '@/data/homepage';
+import { projects, type Project } from '@/data/portfolio';
 
 export default function Projects() {
-  const featured = projects.filter((p) => p.featured);
+  const featured = homepageData.selectedWork.map<Project>((project) => ({
+    title: project.title,
+    domain: project.domain,
+    role: project.role,
+    description: project.summary,
+    impacts: project.bullets,
+    stack: project.stack,
+    caseStudyPath: project.caseStudy?.href,
+  }));
   const others = projects.filter((p) => !p.featured);
 
   return (
@@ -13,7 +22,7 @@ export default function Projects() {
       <SectionHeading
         label="Portfolio"
         title="Projects & impact"
-        subtitle="Every card tells what I built, how I contributed, and the stack behind it."
+        subtitle="Selected work across insurance, automotive operations, and education."
       />
 
       <p className="tag mb-6 w-fit">Featured</p>

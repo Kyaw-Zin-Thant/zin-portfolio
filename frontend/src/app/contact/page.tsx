@@ -2,18 +2,19 @@
 
 import { motion } from 'framer-motion';
 import Image from 'next/image';
-import { FaEnvelope, FaGithub, FaLinkedin, FaPhone, FaWhatsapp } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaPhone, FaWhatsapp } from 'react-icons/fa';
 import { FiDownload, FiMail } from 'react-icons/fi';
-import CTABanner from '@/components/home/CTABanner';
+import { CopyEmail } from '@/components/home/HomepageActions';
 import SectionHeading from '@/components/SectionHeading';
 import { profile } from '@/data/portfolio';
 
 const contactItems = [
   {
-    icon: FaEnvelope,
-    label: 'Email',
-    href: `mailto:${profile.email}?subject=${encodeURIComponent(profile.mailtoSubject)}`,
-    value: profile.email,
+    icon: FaLinkedin,
+    label: 'LinkedIn',
+    href: profile.linkedin,
+    value: 'Connect on LinkedIn',
+    external: true,
   },
   {
     icon: FaPhone,
@@ -35,13 +36,7 @@ const contactItems = [
     value: '+66 959 494 506',
     external: true,
   },
-  {
-    icon: FaLinkedin,
-    label: 'LinkedIn',
-    href: profile.linkedin,
-    value: 'linkedin.com/in/kyaw-zin-thant',
-    external: true,
-  },
+
   {
     icon: FaGithub,
     label: 'GitHub',
@@ -60,17 +55,19 @@ export default function Contact() {
         <SectionHeading
           label="Contact"
           title="Let's talk"
-          subtitle="Recruiting, consulting, or just want to say hi — I reply within 1–2 business days."
+          subtitle="Get in touch about senior engineering roles, consulting, or technical collaborations."
         />
 
-        <motion.a
-          href={mailto}
-          className="btn-primary mb-8 flex w-full sm:hidden"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-        >
-          <FiMail /> Quick email
-        </motion.a>
+        <div className="card-glass mb-6 p-5">
+          <p className="break-words font-medium">{profile.email}</p>
+          <div className="mt-4 flex flex-wrap gap-3">
+            <a href={mailto} className="btn-primary"><FiMail /> Email me</a>
+            <CopyEmail email={profile.email} className="btn-ghost" />
+            <a href={profile.resumePath} download className="btn-ghost">
+              <FiDownload /> Download résumé
+            </a>
+          </div>
+        </div>
 
         <motion.div
           className="space-y-3"
@@ -99,16 +96,12 @@ export default function Contact() {
             </a>
           ))}
 
-          <a href={profile.resumePath} download className="btn-ghost mt-4 flex w-full">
-            <FiDownload /> Download 2026 resume
-          </a>
         </motion.div>
 
         <p className="mt-8 text-center text-sm" style={{ color: 'var(--muted)' }}>
           {profile.location} · {profile.timezone} · Remote-friendly
         </p>
       </div>
-      <CTABanner />
     </>
   );
 }

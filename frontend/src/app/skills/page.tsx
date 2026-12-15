@@ -2,56 +2,38 @@
 
 import { motion } from 'framer-motion';
 import SectionHeading from '@/components/SectionHeading';
-import { profile, skillCategories, skillProficiency } from '@/data/portfolio';
-
-const levelWidth = {
-  expert: '95%',
-  advanced: '80%',
-  proficient: '65%',
-} as const;
+import { homepageData } from '@/data/homepage';
+import { skillCategories } from '@/data/portfolio';
 
 export default function Skills() {
   return (
     <div className="section-pad">
       <SectionHeading
         label="Expertise"
-        title="Skills & depth"
-        subtitle={`What I use in production as a ${profile.title} — honest tiers, not buzzword soup.`}
+        title="Skills in practice"
+        subtitle="The technologies I used and the work I delivered with them."
       />
 
-      <div className="mb-16 space-y-8">
-        {skillProficiency.map((group, gi) => (
-          <motion.div
-            key={group.group}
-            className="card-glass p-6 sm:p-8"
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: gi * 0.08 }}
-          >
-            <h3 className="font-display text-lg font-bold">{group.group}</h3>
-            <div className="mt-6 space-y-5">
-              {group.skills.map((skill) => (
-                <div key={skill.name}>
-                  <div className="mb-2 flex justify-between text-sm">
-                    <span className="font-medium">{skill.name}</span>
-                    <span style={{ color: 'var(--muted)' }}>{skill.years}</span>
-                  </div>
-                  <div className="skill-bar">
-                    <motion.div
-                      className="skill-bar-fill"
-                      initial={{ width: '0%' }}
-                      whileInView={{ width: levelWidth[group.level] }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 0.8, ease: 'easeOut' }}
-                    />
-                  </div>
-                </div>
-              ))}
-            </div>
-          </motion.div>
+      <div className="mb-16 grid gap-5 lg:grid-cols-3">
+        {homepageData.selectedWork.map((project) => (
+          <article key={project.id} className="card-glass p-6">
+            <h2 className="font-display text-lg font-bold">{project.title}</h2>
+            <p className="mt-3 text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>
+              {project.summary}
+            </p>
+            <p className="mt-4 font-mono text-xs leading-relaxed">{project.stack.join(' · ')}</p>
+          </article>
         ))}
       </div>
+
+      <section className="card-glass mb-16 p-6" aria-labelledby="engineering-workflow">
+        <h2 id="engineering-workflow" className="font-display text-lg font-bold">Engineering workflow</h2>
+        <p className="mt-3 text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>
+          I use Claude Code to explore codebases, trace failures, and draft tests. I verify changes with
+          repeatable checks and use GitHub Actions and Kubernetes in the release workflow.
+        </p>
+        <p className="mt-4 font-mono text-xs leading-relaxed">{homepageData.howIWork.tools.join(' · ')}</p>
+      </section>
 
       <SectionHeading
         label="Toolbox"

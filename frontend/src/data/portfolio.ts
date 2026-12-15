@@ -3,7 +3,7 @@ export const profile = {
   nameShort: 'Zin',
   title: 'Senior Full Stack Engineer',
   tagline:
-    'I build and ship frontend and backend features for a life insurance distribution platform.',
+    'I helped build Apeiron, a life insurance distribution platform, with the CoverGo engineering team. I work across the Vue 3 frontend, NestJS APIs, Temporal workflows, and production releases.',
   location: 'Ho Chi Minh City, Vietnam',
   timezone: 'GMT+7',
   email: 'contact@kyawzinthant.dev',
@@ -14,12 +14,12 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/kyaw-zin-thant-16897615a/',
   whatsapp: 'https://wa.me/66959494506',
   zalo: 'tel:+840559401740',
-  yearsExperience: '6+',
+  yearsExperience: '7+',
   mailtoSubject: 'Senior Full Stack Engineer — Opportunity',
 };
 
 export const highlights = [
-  { label: 'Years shipping', value: '6+', detail: 'Production systems' },
+  { label: 'Years shipping', value: profile.yearsExperience, detail: 'Production systems' },
   { label: 'Workflow orchestration', value: 'Temporal', detail: 'Insurance distribution' },
   { label: 'Domains', value: '4', detail: 'Insurtech · Auto · EdTech · Telco' },
   { label: 'Cloud focus', value: 'AWS', detail: 'Terraform · CI/CD' },
@@ -88,7 +88,7 @@ export const projects: Project[] = [
     domain: 'Insurtech · CoverGo',
     role: 'Senior Full Stack Engineer',
     description:
-      'I work with the CoverGo team on a life-insurance distribution platform. I helped establish the monorepo, which includes a Vue 3 SPA, a NestJS and Temporal worker, and a shared type library.',
+      'I helped establish Apeiron’s monorepo and built the platform alongside the CoverGo team. My work spans insurance applications, policy issuance, AI document extraction, task scheduling, audit history, and releases to UAT and production.',
     impacts: [
       'Built Policy Issuance end to end, including contract validation, premium schedules, shipment tracking, generated letters, and reminders',
       'Built document classification and splitting, a job ledger for distributed workers, and a shared OCR-to-form field mapper',
@@ -233,6 +233,8 @@ export const skillCategories = [
   },
 ];
 
+export const fptPeriod = 'Apr 2023 – May 2025';
+
 export const experience = [
   {
     period: 'Dec 2025 – Present',
@@ -241,11 +243,11 @@ export const experience = [
     website: 'https://covergo.com/',
     logo: '/covergo.png',
     summary:
-      'Develop and maintain a life-insurance distribution platform with the CoverGo engineering team. My contributions include end-to-end Policy Issuance, AI document extraction, and releases to UAT and production.',
+      'I helped establish Apeiron’s monorepo and built the platform alongside the CoverGo team. My work spans insurance applications, policy issuance, AI document extraction, task scheduling, audit history, and releases to UAT and production.',
     technologies: ['Vue 3', 'TypeScript', 'NestJS', 'Temporal', 'Nx', 'GitHub Actions'],
   },
   {
-    period: 'Apr 2023 – May 2025',
+    period: fptPeriod,
     role: 'Senior Full Stack Developer',
     company: 'FPT Software',
     website: 'https://www.fpt-software.com/',
