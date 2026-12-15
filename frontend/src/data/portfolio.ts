@@ -3,7 +3,7 @@ export const profile = {
   nameShort: 'Zin',
   title: 'Senior Full Stack Engineer',
   tagline:
-    'I build insurance workflows and document processing services at CoverGo, from Vue 3 interfaces to NestJS APIs and Temporal workers.',
+    'I helped build Apeiron, a life insurance distribution platform, with the CoverGo engineering team. I work across the Vue 3 frontend, NestJS APIs, Temporal workflows, and production releases.',
   location: 'Ho Chi Minh City, Vietnam',
   timezone: 'GMT+7',
   email: 'contact@kyawzinthant.dev',
@@ -88,7 +88,7 @@ export const projects: Project[] = [
     domain: 'Insurtech · CoverGo',
     role: 'Senior Full Stack Engineer',
     description:
-      'I work with the CoverGo team on a life-insurance distribution platform. I helped establish the monorepo, which includes a Vue 3 SPA, a NestJS and Temporal worker, and a shared type library.',
+      'I helped establish Apeiron’s monorepo and built the platform alongside the CoverGo team. My work spans insurance applications, policy issuance, AI document extraction, task scheduling, audit history, and releases to UAT and production.',
     impacts: [
       'Built Policy Issuance end to end, including contract validation, premium schedules, shipment tracking, generated letters, and reminders',
       'Built document classification and splitting, a job ledger for distributed workers, and a shared OCR-to-form field mapper',
@@ -243,7 +243,7 @@ export const experience = [
     website: 'https://covergo.com/',
     logo: '/covergo.png',
     summary:
-      'Develop and maintain a life-insurance distribution platform with the CoverGo engineering team. My contributions include end-to-end Policy Issuance, AI document extraction, and releases to UAT and production.',
+      'I helped establish Apeiron’s monorepo and built the platform alongside the CoverGo team. My work spans insurance applications, policy issuance, AI document extraction, task scheduling, audit history, and releases to UAT and production.',
     technologies: ['Vue 3', 'TypeScript', 'NestJS', 'Temporal', 'Nx', 'GitHub Actions'],
   },
   {

@@ -22,8 +22,10 @@ export default function About() {
       >
         <p style={{ color: 'var(--muted)' }}>
           I have {profile.yearsExperience} years of experience across insurance, automotive, education,
-          and telecom. At CoverGo, I helped establish the Apeiron monorepo and built Policy Issuance
-          from contract validation through reminders. I also work on document extraction and production releases.
+          and telecom. At CoverGo, I helped build the Apeiron Distribution Platform with the engineering
+          team, from setting up the monorepo to delivering frontend features, backend workflows, and
+          production releases. My work includes insurance applications, policy issuance, AI document
+          extraction, and audit history.
         </p>
         <p style={{ color: 'var(--muted)' }}>
           At FPT Software, I built dealer operations features for Cox Automotive’s Workbench and led

@@ -61,7 +61,7 @@ export const homepageData = {
       "role": "Senior Full Stack Engineer",
       "period": "Dec 2025 – Present",
       "location": profile.location,
-      "summary": "I work with the CoverGo team on an enterprise life-insurance distribution platform. I helped establish the monorepo, spanning a Vue 3 SPA, NestJS APIs, Temporal workers, and a shared TypeScript contract library.",
+      "summary": "I helped establish Apeiron’s monorepo and built the platform alongside the CoverGo team. My work spans insurance applications, policy issuance, AI document extraction, task scheduling, audit history, and releases to UAT and production.",
       "bullets": [
         "Built Policy Issuance end to end, including contract validation, premium schedules, shipment tracking, generated letters, and automated reminders.",
         "Built document classification and splitting, a job ledger for distributed workers, and a shared OCR-to-form field mapper.",

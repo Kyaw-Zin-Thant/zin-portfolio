@@ -19,7 +19,7 @@ export default function Skills() {
           <article key={project.id} className="card-glass p-6">
             <h2 className="font-display text-lg font-bold">{project.title}</h2>
             <p className="mt-3 text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>
-              {project.bullets[0]}
+              {project.summary}
             </p>
             <p className="mt-4 font-mono text-xs leading-relaxed">{project.stack.join(' · ')}</p>
           </article>
